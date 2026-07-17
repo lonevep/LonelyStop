@@ -1,0 +1,11 @@
+name: lonelystop
+description: 基于 lore 检测的物品使用限制插件 (丢弃/食用/使用/工作台/熔炉)
+version: '1.0'
+main: com.lonelystop.Lonelystop
+load: POSTWORLD
+authors: [ lone_vep ]
+commands:
+  lonelystop:
+    description: 重载 lonelystop 插件配置
+    aliases: [lsp]
+    usage: /lonelystop reload
